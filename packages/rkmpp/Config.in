@@ -3,4 +3,4 @@ config BR2_PACKAGE_RKMPP
     help
         Rockchip Media Processing Platform (RKMPP).
 
-        Source: https://github.com/rockchip-linux/mpp
+        Source: https://github.com/HermanChen/mpp
